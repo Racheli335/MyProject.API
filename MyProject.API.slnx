@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MyProject.API/1.MyProject.API.csproj" />
+  <Project Path="MyProject.Core/3.MyProject.Core.csproj" />
+  <Project Path="MyProject.Data/4.MyProject.Data.csproj" />
+  <Project Path="MyProject.Service/2.MyProject.Service.csproj" />
+</Solution>
